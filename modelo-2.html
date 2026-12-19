@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pousada Lua &amp; Sol · Modelo Tropical</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--sea:#0b5560;--tq:#0fa3a3;--tq2:#e3f6f4;--sun:#f6a623;--ink:#17323a;--soft:#5b7177;--bg:#ffffff;--sand:#f7f1e6;color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;font:16px/1.6 "Nunito Sans",system-ui,sans-serif;color:var(--ink);background:var(--bg);overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit}
+.script{font-family:"Kaushan Script",cursive;font-weight:400;line-height:1.1}
+.wrap{max-width:1180px;margin:0 auto;padding-inline:max(5vw,16px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;border-radius:999px;border:0;background:var(--sea);color:#fff;font:800 15px "Nunito Sans",sans-serif;text-decoration:none;cursor:pointer}
+.btn.sun{background:var(--sun);color:#2a1a00}
+.btn:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+/* header */
+header{position:fixed;inset:0 0 auto;z-index:20;transition:background .25s,box-shadow .25s}
+header.solid{background:rgba(11,85,96,.96);box-shadow:0 6px 20px rgba(0,0,0,.15)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;height:72px}
+.logo{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none}
+.logo b{font:400 28px "Kaushan Script",cursive}
+.nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0}
+.nav ul a{color:#fff;text-decoration:none;font-weight:700;font-size:15px}
+@media(max-width:860px){.nav ul{display:none}}
+/* hero */
+.hero{position:relative;min-height:min(100svh,860px);display:grid;align-items:center;color:#fff;isolation:isolate}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(6,40,46,.55),rgba(6,40,46,.25) 40%,rgba(6,40,46,.7))}
+.hero .wrap{padding-top:90px;padding-bottom:150px;text-align:center}
+.hero h1{font-size:clamp(54px,10vw,120px);margin:0;text-shadow:0 4px 30px rgba(0,0,0,.35)}
+.hero p{font-size:clamp(17px,2.2vw,21px);max-width:40ch;margin:10px auto 28px;opacity:.95}
+.badges{display:flex;justify-content:center;flex-wrap:wrap;gap:10px}
+.badges span{background:rgba(255,255,255,.16);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.3);padding:8px 16px;border-radius:999px;font-weight:700;font-size:14px}
+/* torn edges */
+.torn-b,.torn-t{position:absolute;left:0;right:0;height:46px;background:var(--bg);z-index:1;
+ -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 46' preserveAspectRatio='none'%3E%3Cpath d='M0 30 L40 18 L80 26 L130 12 L170 24 L220 16 L260 28 L310 10 L360 22 L400 14 L450 27 L500 13 L545 25 L600 11 L650 23 L700 15 L745 29 L800 12 L850 24 L900 16 L950 28 L1000 13 L1050 25 L1100 15 L1150 26 L1200 14 L1200 46 L0 46Z'/%3E%3C/svg%3E") 0 0/100% 100%;
+ mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 46' preserveAspectRatio='none'%3E%3Cpath d='M0 30 L40 18 L80 26 L130 12 L170 24 L220 16 L260 28 L310 10 L360 22 L400 14 L450 27 L500 13 L545 25 L600 11 L650 23 L700 15 L745 29 L800 12 L850 24 L900 16 L950 28 L1000 13 L1050 25 L1100 15 L1150 26 L1200 14 L1200 46 L0 46Z'/%3E%3C/svg%3E") 0 0/100% 100%}
+.torn-b{bottom:-1px}.torn-t{top:-1px;transform:scaleY(-1)}
+/* booking */
+.book{position:relative;z-index:3;margin:-110px auto 0;max-width:980px;background:#fff;border-radius:22px;box-shadow:0 24px 60px rgba(6,40,46,.2);padding:18px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) auto;gap:10px;align-items:end}
+.book label{display:grid;gap:4px;font-size:13px;font-weight:800;color:var(--soft);padding:8px 12px;border:1.5px solid #dbe7e6;border-radius:14px}
+.book input,.book select{border:0;font:700 16px "Nunito Sans",sans-serif;color:var(--ink);background:transparent;min-height:30px;width:100%}
+.book .btn{min-height:62px;border-radius:14px}
+@media(max-width:760px){.book{grid-template-columns:minmax(0,1fr) minmax(0,1fr);margin-inline:16px}.book .btn,.book label:nth-child(3){grid-column:1/-1}}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,140%);background:var(--sea);color:#fff;padding:14px 20px;border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.25);transition:transform .3s;z-index:50;max-width:calc(100% - 32px);font-weight:600}
+.toast.on{transform:translate(-50%,0)}
+/* sections */
+section{padding:96px 0;position:relative}
+.kicker{color:var(--tq);font-weight:800;margin:0 0 4px}
+h2{font-size:clamp(38px,5.4vw,58px);margin:0 0 14px;color:var(--sea)}
+.lead{color:var(--soft);font-size:18px;max-width:56ch}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:56px;align-items:center}
+@media(max-width:860px){.split{grid-template-columns:minmax(0,1fr)}}
+.collage{position:relative;height:500px}
+.collage img{position:absolute;border:8px solid #fff;border-radius:6px;box-shadow:0 18px 40px rgba(6,40,46,.22);object-fit:cover}
+.collage img:nth-child(1){width:62%;height:62%;right:0;top:0;transform:rotate(3deg)}
+.collage img:nth-child(2){width:56%;height:56%;left:0;bottom:30px;transform:rotate(-4deg);z-index:2}
+.collage img:nth-child(3){width:38%;height:40%;right:6%;bottom:0;transform:rotate(2deg);z-index:3}
+@media(max-width:560px){.collage{height:380px}}
+.stats{display:flex;flex-wrap:wrap;gap:28px;margin-top:26px}
+.stats b{display:block;font-size:38px;color:var(--tq);line-height:1}
+.stats span{color:var(--soft);font-size:14px}
+/* photo band */
+.band{position:relative;min-height:440px;display:grid;place-items:center;color:#fff;text-align:center;isolation:isolate;padding:120px 16px}
+.band>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.band::after{content:"";position:absolute;inset:0;background:rgba(6,40,46,.45);z-index:-1}
+.band h2{color:#fff;font-size:clamp(36px,6vw,64px);text-shadow:0 3px 20px rgba(0,0,0,.3)}
+.band p{max-width:52ch;margin:0 auto;font-size:18px}
+/* suites */
+.suites{background:var(--tq2)}
+.rail{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(280px,1fr);gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px 2px 24px}
+@media(min-width:1000px){.rail{grid-auto-columns:calc((100% - 44px)/3)}}
+.card{scroll-snap-align:start;background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 10px 30px rgba(6,40,46,.08);display:flex;flex-direction:column}
+.card .ph{position:relative}
+.card .ph img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.card .tag{position:absolute;left:14px;top:14px;background:var(--sun);color:#2a1a00;font-weight:800;font-size:13px;padding:5px 12px;border-radius:999px}
+.card .bd{padding:18px 20px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card h3{margin:0;font-size:21px;color:var(--sea)}
+.feat{display:flex;flex-wrap:wrap;gap:8px 16px;color:var(--soft);font-size:14px;margin:0;padding:0;list-style:none}
+.feat li{display:flex;align-items:center;gap:6px}
+.feat svg{color:var(--tq)}
+.card .pr{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:auto;padding-top:10px;border-top:1px dashed #d4e4e2}
+.card .pr b{font-size:22px;color:var(--ink)}.card .pr small{display:block;color:var(--soft);font-size:13px}
+.railnav{display:flex;gap:10px;justify-content:flex-end;margin-bottom:6px}
+.railnav button{width:46px;height:46px;border-radius:50%;border:2px solid var(--sea);background:#fff;color:var(--sea);font-size:20px;cursor:pointer}
+.note{font-size:13px;color:var(--soft)}
+/* lazer */
+.am{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:26px}
+.am div{background:var(--sand);border-radius:16px;padding:18px;font-weight:800;color:var(--sea);display:grid;gap:8px}
+.am svg{color:var(--tq)}
+/* reviews */
+.rev{background:var(--sea);color:#fff;text-align:center}
+.rev h2{color:#fff}
+.score{display:inline-grid;place-items:center;width:130px;height:130px;border-radius:50%;background:var(--sun);color:#2a1a00;margin:10px auto 18px}
+.score b{font-size:46px;line-height:1}.score span{font-weight:800;font-size:14px}
+.rev blockquote{font:400 clamp(24px,3.4vw,34px)/1.3 "Kaushan Script",cursive;max-width:30ch;margin:16px auto 8px}
+.rev cite{font-style:normal;opacity:.85}
+.bars{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px 30px;max-width:900px;margin:40px auto 0;text-align:left}
+.bars div{display:grid;grid-template-columns:1fr auto;gap:6px;font-weight:700;font-size:15px}
+.bars i{grid-column:1/-1;height:8px;border-radius:9px;background:rgba(255,255,255,.18);overflow:hidden}
+.bars i::before{content:"";display:block;height:100%;width:var(--w);background:var(--sun)}
+/* contact */
+.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;margin-top:30px}
+.contact div{border:2px solid var(--tq2);border-radius:18px;padding:22px}
+.contact b{display:block;color:var(--sea);font-size:18px;margin-bottom:4px}
+footer{background:#073a42;color:#cfe7e6;padding:80px 0 30px;position:relative}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:center}
+footer .logo b{font-size:34px}
+.demo{position:fixed;right:16px;bottom:16px;z-index:30;background:#fff;color:var(--ink);border-radius:999px;padding:10px 16px;font-size:13px;font-weight:800;box-shadow:0 8px 24px rgba(0,0,0,.2);text-decoration:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.toast{transition:none}}
+</style>
+</head>
+<body>
+<header id="hdr"><div class="wrap nav">
+  <a class="logo" href="#topo"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="16" fill="#f6a623"/><path d="M22 8a10 10 0 1 0 4 15A11 11 0 0 1 22 8z" fill="#0b5560"/></svg><b>Lua &amp; Sol</b></a>
+  <ul><li><a href="#pousada">A pousada</a></li><li><a href="#suites">Suítes</a></li><li><a href="#lazer">Lazer</a></li><li><a href="#avaliacoes">Avaliações</a></li><li><a href="#contato">Contato</a></li></ul>
+  <a class="btn sun" href="#reservar">Reservar</a>
+</div></header>
+
+<main id="topo">
+<section class="hero" style="padding:0">
+  <img src="fotos/piscina.jpg" alt="Piscina da pousada cercada de coqueiros e jardim">
+  <div class="wrap">
+    <h1 class="script">Lua &amp; Sol</h1>
+    <p>Uma chácara florida à beira do rio, no centro de Castelo, Espírito Santo.</p>
+    <div class="badges"><span>9,4 no Booking</span><span>Café da manhã incluso</span><span>Aceita pets</span></div>
+  </div>
+  <div class="torn-b"></div>
+</section>
+
+<form class="book" id="reservar" aria-label="Ver disponibilidade">
+  <label>Check-in<input type="date" id="d1"></label>
+  <label>Check-out<input type="date" id="d2"></label>
+  <label>Hóspedes<select><option>1 adulto</option><option selected>2 adultos</option><option>3 adultos</option><option>4 adultos</option></select></label>
+  <button class="btn" type="submit">Ver suítes livres</button>
+</form>
+
+<section id="pousada"><div class="wrap split">
+  <div>
+    <p class="kicker">Bem-vindo a Castelo</p>
+    <h2 class="script">Conheça a Lua &amp; Sol</h2>
+    <p class="lead">Coqueiros, árvores frutíferas e uma piscina no meio do jardim, numa rua tranquila a poucos passos da igreja matriz. Quem recebe é a própria dona, com o café da manhã caseiro já incluso na diária.</p>
+    <div class="stats"><div><b>9,9</b><span>atendimento no Booking</span></div><div><b>9,6</b><span>localização</span></div><div><b>0,8 km</b><span>do centro histórico</span></div></div>
+  </div>
+  <div class="collage">
+    <img src="fotos/jardim-escada.jpg" alt="Jardim com escada de pedra e flores">
+    <img src="fotos/rede.jpg" alt="Rede na varanda de madeira">
+    <img src="fotos/cafe-mesa.jpg" alt="Mesa do café da manhã">
+  </div>
+</div></section>
+
+<section class="band">
+  <img src="fotos/chales.jpg" alt="Chalés entre coqueiros no gramado">
+  <div class="torn-t"></div>
+  <div><h2 class="script">Descanse entre o rio e as montanhas</h2><p>Castelo é porta de entrada para o Forno Grande, as cachoeiras e o Castelinho. Na volta, a piscina e a rede esperam por você.</p></div>
+  <div class="torn-b"></div>
+</section>
+
+<section class="suites" id="suites"><div class="wrap">
+  <p class="kicker">Hospedagem</p>
+  <div style="display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap">
+    <h2 class="script" style="margin:0">Nossas suítes</h2>
+    <div class="railnav"><button type="button" id="prev" aria-label="Suítes anteriores">‹</button><button type="button" id="next" aria-label="Próximas suítes">›</button></div>
+  </div>
+  <div class="rail" id="rail"></div>
+  <p class="note">Esboço rápido: valores de exemplo. O site final pode ter qualquer formato.</p>
+</div></section>
+
+<section id="lazer"><div class="wrap split">
+  <div class="collage">
+    <img src="fotos/piscina-deck.jpg" alt="Deck da piscina">
+    <img src="fotos/varanda.jpg" alt="Varanda com vista para o jardim">
+    <img src="fotos/bar.jpg" alt="Bar da pousada">
+  </div>
+  <div>
+    <p class="kicker">Lazer</p>
+    <h2 class="script">Dias sem pressa</h2>
+    <p class="lead">Piscina, deck, redes nas varandas e um jardim enorme para as crianças e os pets.</p>
+    <div class="am" id="am"></div>
+  </div>
+</div></section>
+
+<section class="rev" id="avaliacoes">
+  <div class="torn-t" style="background:#fff"></div>
+  <div class="wrap">
+    <h2 class="script">O que dizem os hóspedes</h2>
+    <div class="score"><b>9,4</b><span>Fantástico</span></div>
+    <blockquote>“Atendimento personalizado realizado pela Deise é o diferencial.”</blockquote>
+    <cite>Marcos, hóspede no Booking · agosto de 2024</cite>
+    <div class="bars" id="bars"></div>
+  </div>
+</section>
+
+<section id="contato"><div class="wrap">
+  <p class="kicker">Como chegar</p>
+  <h2 class="script">Estamos te esperando</h2>
+  <div class="contact">
+    <div><b>Endereço</b>Rua Romeu Barbosa, Castelo – ES<br>a 0,8 km da Igreja Matriz</div>
+    <div><b>Telefone</b>(28) 3542-0119</div>
+    <div><b>Check-in e check-out</b>Entrada das 12h às 18h<br>Saída até as 13h</div>
+  </div>
+</div></section>
+</main>
+
+<footer>
+  <div class="torn-t" style="background:#fff"></div>
+  <div class="wrap">
+    <a class="logo" href="#topo"><b>Lua &amp; Sol</b></a>
+    <span>Pousada Lua &amp; Sol · Castelo, Espírito Santo</span>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+  const rooms = [
+    ['Suíte Standard','suite-standard',2,'Cama de casal',374],
+    ['Suíte com Varanda','varanda-corredor',2,'Varanda e rede',403],
+    ['Suíte Deluxe Queen','suite-queen',3,'Queen + sofá-cama',430],
+    ['Suíte King-size','suite-king',2,'Cama king-size',460],
+    ['Suíte Família','suite-familia',4,'Casal + solteiros',490],
+    ['Suíte com Hidromassagem','banheiro-hidro',2,'Banheira de hidro',540],
+  ];
+  const ic = {
+    p:'<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg>',
+    b:'<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 18v-6h18v6M3 12V7h8v5M3 18v2M21 18v2"/></svg>',
+    c:'<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 9h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zM17 10h2a2 2 0 0 1 0 4h-2"/></svg>'
+  };
+  document.getElementById('rail').innerHTML = rooms.map(([n,img,cap,bed,p]) => `<article class="card">
+    <div class="ph"><img src="fotos/${img}.jpg" alt="${n}" loading="lazy"><span class="tag">Café incluso</span></div>
+    <div class="bd"><h3>${n}</h3>
+      <ul class="feat"><li>${ic.p}Até ${cap} pessoas</li><li>${ic.b}${bed}</li><li>${ic.c}Café da manhã</li></ul>
+      <div class="pr"><div><small>a partir de</small><b>R$ ${p}</b><small>por noite</small></div><a class="btn" href="#reservar">Reservar</a></div></div></article>`).join('');
+  const rail = document.getElementById('rail');
+  const step = d => rail.scrollBy({left: d * (rail.querySelector('.card').offsetWidth + 22), behavior:'smooth'});
+  document.getElementById('prev').onclick = () => step(-1);
+  document.getElementById('next').onclick = () => step(1);
+  rail.addEventListener('keydown', e => { if (e.key === 'ArrowRight') step(1); if (e.key === 'ArrowLeft') step(-1); });
+
+  const am = ['Piscina com deck','Wi-Fi grátis','Estacionamento','Aceita pets','Café caseiro','Jardim amplo'];
+  document.getElementById('am').innerHTML = am.map(a => `<div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>${a}</div>`).join('');
+
+  const bars = [['Funcionários',9.9],['Localização',9.6],['Conforto',9.4],['Comodidades',9.3],['Limpeza',9.3],['Custo-benefício',9.0]];
+  document.getElementById('bars').innerHTML = bars.map(([n,v]) => `<div><span>${n}</span><span>${String(v).replace('.',',')}</span><i style="--w:${v*10}%"></i></div>`).join('');
+
+  const hdr = document.getElementById('hdr');
+  const onS = () => hdr.classList.toggle('solid', scrollY > 60); onS(); addEventListener('scroll', onS, {passive:true});
+
+  const t0 = new Date(); const iso = d => `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+  const d1 = document.getElementById('d1'), d2 = document.getElementById('d2');
+  d1.min = iso(t0); d2.min = iso(new Date(+t0 + 864e5));
+  const toast = document.getElementById('toast'); let tt;
+  document.getElementById('reservar').addEventListener('submit', e => {
+    e.preventDefault();
+    toast.textContent = 'No site final, aqui abre o calendário com as suítes livres e o hóspede reserva sozinho (veja funcionando no Esboço 1).';
+    toast.classList.add('on'); clearTimeout(tt); tt = setTimeout(() => toast.classList.remove('on'), 5000);
+  });
+}
+</script>
+<style>
+.orc-ball{position:fixed;left:18px;bottom:18px;z-index:9999;width:60px;height:60px;border-radius:50%;background:#1f3dff;color:#fff;display:grid;place-items:center;box-shadow:0 10px 28px rgba(15,25,90,.35);text-decoration:none;transition:transform .2s}
+.orc-ball:hover{transform:scale(1.07)}
+.orc-ball:focus-visible{outline:3px solid #ffd23f;outline-offset:3px}
+.orc-ball span{position:absolute;left:70px;white-space:nowrap;background:#11152a;color:#fff;font:600 13px Inter,system-ui,sans-serif;padding:7px 12px;border-radius:999px;opacity:0;transform:translateX(-6px);transition:opacity .2s,transform .2s;pointer-events:none}
+.orc-ball:hover span,.orc-ball:focus-visible span{opacity:1;transform:none}
+@media(max-width:700px){.orc-ball{bottom:84px;width:54px;height:54px}}
+@media(prefers-reduced-motion:reduce){.orc-ball,.orc-ball span{transition:none}}
+</style>
+<a class="orc-ball" href="index.html#investimento" aria-label="Voltar ao orçamento"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg><span>Voltar ao orçamento</span></a></body>
+</html>
