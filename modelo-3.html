@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pousada Lua &amp; Sol · Modelo Clean</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#1769ff;--blue2:#0f4fd1;--sky:#eef4ff;--ink:#141b2d;--soft:#636b80;--line:#e5e9f2;--gold:#ffb400;--bg:#fff;color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;font:16px/1.6 Poppins,system-ui,sans-serif;color:var(--ink);background:var(--bg);overflow-x:clip}
+img{display:block;max-width:100%}
+.wrap{max-width:1200px;margin:0 auto;padding-inline:max(4vw,16px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:12px;border:0;background:var(--blue);color:#fff;font:600 15px Poppins,sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{background:var(--blue2)}
+.btn.ghost{background:var(--sky);color:var(--blue)}
+.btn:focus-visible,input:focus-visible,select:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;height:74px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:700;font-size:20px}
+.nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0}
+.nav ul a{text-decoration:none;color:var(--soft);font-weight:500;font-size:15px}
+.nav ul a:hover{color:var(--blue)}
+@media(max-width:880px){.nav ul{display:none}}
+/* hero */
+.hero{padding:22px 0 0}
+.hbox{position:relative;border-radius:28px;overflow:hidden;min-height:560px;display:flex;align-items:flex-end;isolation:isolate}
+.hbox>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hbox::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,20,45,.72),rgba(10,20,45,.15) 65%);z-index:-1}
+.htext{color:#fff;padding:56px clamp(22px,5vw,64px) 140px;max-width:640px}
+.pill{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.18);backdrop-filter:blur(6px);padding:7px 14px;border-radius:999px;font-size:14px;font-weight:500}
+.hero h1{font-size:clamp(36px,5.4vw,60px);line-height:1.07;margin:16px 0 12px}
+.hero p{font-size:18px;opacity:.92;margin:0}
+.search{position:relative;z-index:3;margin:-84px auto 0;width:min(100% - 32px,1060px);background:#fff;border-radius:20px;box-shadow:0 24px 60px rgba(20,40,90,.16);padding:16px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) auto;gap:12px;align-items:stretch}
+.search label{display:grid;gap:2px;padding:10px 14px;background:var(--sky);border-radius:14px;font-size:13px;color:var(--soft);font-weight:500}
+.search input,.search select{border:0;background:transparent;font:600 16px Poppins,sans-serif;color:var(--ink);min-height:28px;width:100%}
+.search .btn{min-height:64px;padding:0 30px}
+@media(max-width:780px){.search{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.search .btn,.search label:nth-child(3){grid-column:1/-1}.htext{padding-bottom:120px}}
+/* features */
+section{padding:88px 0}
+.head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:30px}
+h2{font-size:clamp(30px,4vw,42px);line-height:1.12;margin:0 0 8px}
+.sub{color:var(--soft);margin:0;max-width:56ch}
+.feats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:16px}
+.feat{border:1px solid var(--line);border-radius:18px;padding:22px;display:grid;gap:10px}
+.feat .ico{width:48px;height:48px;border-radius:14px;background:var(--sky);color:var(--blue);display:grid;place-items:center}
+.feat b{font-size:16px}.feat span{color:var(--soft);font-size:14px}
+/* rooms */
+.rooms{background:var(--sky)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:22px}
+.room{background:#fff;border-radius:22px;overflow:hidden;box-shadow:0 8px 24px rgba(20,40,90,.06);display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
+.room:hover{transform:translateY(-4px);box-shadow:0 16px 40px rgba(20,40,90,.12)}
+.room .ph{position:relative;padding:10px 10px 0}
+.room .ph img{width:100%;aspect-ratio:16/11;object-fit:cover;border-radius:16px}
+.room .off{position:absolute;left:22px;top:22px;background:var(--blue);color:#fff;font-size:13px;font-weight:600;padding:5px 12px;border-radius:999px}
+.room .bd{padding:16px 20px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.room .top{display:flex;justify-content:space-between;gap:10px;align-items:start}
+.room h3{margin:0;font-size:18px}
+.stars{color:var(--gold);font-size:14px;white-space:nowrap}
+.room .meta{color:var(--soft);font-size:14px;margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:12px;font-weight:500;color:var(--soft);background:var(--sky);border-radius:8px;padding:4px 9px}
+.room .pr{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:12px;border-top:1px solid var(--line)}
+.room .pr b{font-size:22px;color:var(--blue)}.room .pr small{color:var(--soft);font-size:13px}
+.note{font-size:13px;color:var(--soft);margin-top:18px}
+/* split */
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
+@media(max-width:860px){.split{grid-template-columns:minmax(0,1fr)}}
+.mosaic{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.mosaic img{width:100%;height:100%;object-fit:cover;border-radius:20px;aspect-ratio:3/4}
+.mosaic img:first-child{grid-row:span 2;aspect-ratio:auto}
+.checks{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:16px}
+.checks li{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:start}
+.checks .ok{width:30px;height:30px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center}
+.checks b{display:block}.checks span{color:var(--soft);font-size:15px}
+/* reviews */
+.score{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:24px}
+@media(max-width:860px){.score{grid-template-columns:minmax(0,1fr)}}
+.big{background:var(--blue);color:#fff;border-radius:24px;padding:32px;display:grid;align-content:space-between;gap:20px}
+.big b{font-size:72px;line-height:1}.big p{margin:0;opacity:.9}
+.big q{font-size:20px;line-height:1.45;font-weight:500}
+.cats{border:1px solid var(--line);border-radius:24px;padding:28px;display:grid;gap:16px}
+.cat{display:grid;grid-template-columns:1fr auto;gap:6px;font-weight:500}
+.cat i{grid-column:1/-1;height:8px;background:var(--sky);border-radius:9px;overflow:hidden}
+.cat i::before{content:"";display:block;height:100%;width:var(--w);background:var(--blue);border-radius:9px}
+.src{display:flex;gap:16px;flex-wrap:wrap;color:var(--soft);font-size:14px}
+/* cta */
+.cta{background:var(--ink);color:#fff;border-radius:28px;padding:clamp(28px,5vw,56px);display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.cta h2{margin:0}
+footer{padding:56px 0 34px;border-top:1px solid var(--line);margin-top:88px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:28px}
+.cols b{display:block;margin-bottom:8px}.cols p{margin:0;color:var(--soft);font-size:15px}
+.copy{color:var(--soft);font-size:13px;margin-top:34px}
+.demo{position:fixed;right:16px;bottom:16px;z-index:30;background:var(--ink);color:#fff;border-radius:999px;padding:10px 16px;font-size:13px;font-weight:600;box-shadow:0 8px 24px rgba(0,0,0,.2);text-decoration:none}
+.toast{position:fixed;left:50%;bottom:70px;transform:translate(-50%,160%);background:var(--blue);color:#fff;padding:14px 20px;border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.25);transition:transform .3s;z-index:50;max-width:calc(100% - 32px)}
+.toast.on{transform:translate(-50%,0)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.room,.toast{transition:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="logo" href="#topo"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="10" fill="#1769ff"/><circle cx="16" cy="16" r="7" fill="#ffb400"/><path d="M19 9a7 7 0 1 0 4 10 8 8 0 0 1-4-10z" fill="#fff"/></svg>Lua &amp; Sol</a>
+  <ul><li><a href="#suites">Suítes</a></li><li><a href="#estrutura">Estrutura</a></li><li><a href="#avaliacoes">Avaliações</a></li><li><a href="#contato">Contato</a></li></ul>
+  <a class="btn" href="#busca">Reservar agora</a>
+</div></header>
+
+<main id="topo">
+<section class="hero" style="padding-bottom:0"><div class="wrap">
+  <div class="hbox">
+    <img src="fotos/jardim-escada.jpg" alt="Jardim florido com escada de pedra e piscina">
+    <div class="htext">
+      <span class="pill">★ 9,4 Fantástico no Booking</span>
+      <h1>Seu descanso em Castelo começa aqui</h1>
+      <p>Pousada com piscina, café da manhã incluso e jardim à beira do rio, perto do centro.</p>
+    </div>
+  </div>
+</div></section>
+
+<form class="search" id="busca" aria-label="Buscar disponibilidade">
+  <label>Check-in<input type="date" id="d1"></label>
+  <label>Check-out<input type="date" id="d2"></label>
+  <label>Hóspedes<select><option>1 adulto</option><option selected>2 adultos</option><option>3 adultos</option><option>4 adultos</option></select></label>
+  <button class="btn" type="submit">Buscar suítes</button>
+</form>
+
+<section id="estrutura" style="padding-top:72px"><div class="wrap">
+  <div class="head"><div><h2>Tudo para uma estadia tranquila</h2><p class="sub">O essencial já vem na diária, sem surpresa no check-out.</p></div></div>
+  <div class="feats" id="feats"></div>
+</div></section>
+
+<section class="rooms" id="suites"><div class="wrap">
+  <div class="head"><div><h2>Escolha sua suíte</h2><p class="sub">Mais de 10 suítes, do casal à família inteira.</p></div><a class="btn ghost" href="#busca">Ver disponibilidade</a></div>
+  <div class="grid" id="grid"></div>
+  <p class="note">Esboço rápido: valores de exemplo. O site final pode ter qualquer formato.</p>
+</div></section>
+
+<section><div class="wrap split">
+  <div class="mosaic">
+    <img src="fotos/piscina-escada.jpg" alt="Piscina com escada e jardim">
+    <img src="fotos/cafe-mesa.jpg" alt="Mesa de café da manhã">
+    <img src="fotos/rede.jpg" alt="Rede na varanda">
+  </div>
+  <div>
+    <h2>Por que reservar direto com a pousada</h2>
+    <p class="sub">Sem intermediário: você fala com quem recebe.</p>
+    <ul class="checks">
+      <li><span class="ok">✓</span><div><b>Disponibilidade em tempo real</b><span>Veja as datas livres e reserve na hora, pelo celular.</span></div></li>
+      <li><span class="ok">✓</span><div><b>Atendimento da própria dona</b><span>Nota 9,9 para os funcionários no Booking.</span></div></li>
+      <li><span class="ok">✓</span><div><b>Café da manhã caseiro incluso</b><span>Servido todos os dias, já está no valor da diária.</span></div></li>
+      <li><span class="ok">✓</span><div><b>Seu pet é bem-vindo</b><span>Jardim amplo para ele aproveitar também.</span></div></li>
+    </ul>
+  </div>
+</div></section>
+
+<section id="avaliacoes" style="padding-top:0"><div class="wrap">
+  <div class="head"><div><h2>Avaliado por quem já se hospedou</h2><p class="sub">Notas reais dos hóspedes no Booking.com.</p></div></div>
+  <div class="score">
+    <div class="big"><div><b>9,4</b><p>Fantástico · 33 avaliações no Booking</p></div><div><q>Atendimento personalizado realizado pela Deise é o diferencial.</q><p style="margin-top:10px">Marcos · agosto de 2024</p></div></div>
+    <div class="cats"><div id="cats" style="display:grid;gap:16px"></div><div class="src"><span>Tripadvisor 4,4 de 5</span><span>Booking Awards 2020</span></div></div>
+  </div>
+</div></section>
+
+<section id="contato" style="padding-top:0;padding-bottom:0"><div class="wrap">
+  <div class="cta"><div><h2>Pronto para descansar?</h2><p style="margin:8px 0 0;opacity:.8">Escolha as datas e garanta sua suíte em poucos toques.</p></div><a class="btn" href="#busca">Reservar agora</a></div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div class="cols">
+    <div><b>Pousada Lua &amp; Sol</b><p>Chácara florida à beira do rio, no centro de Castelo – ES.</p></div>
+    <div><b>Endereço</b><p>Rua Romeu Barbosa<br>Castelo – ES</p></div>
+    <div><b>Contato</b><p>(28) 3542-0119</p></div>
+    <div><b>Horários</b><p>Check-in das 12h às 18h<br>Check-out até as 13h</p></div>
+  </div>
+  <p class="copy">Pousada Lua &amp; Sol · Castelo, Espírito Santo</p>
+</div></footer>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+  const svg = p => `<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${p}</svg>`;
+  const feats = [
+    [svg('<path d="M4 9h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zM17 10h2a2 2 0 0 1 0 4h-2M8 3v3M12 3v3"/>'),'Café incluso','Caseiro, todo dia'],
+    [svg('<path d="M2 18c2 0 2-1.5 4-1.5S8 18 10 18s2-1.5 4-1.5 2 1.5 4 1.5 2-1.5 4-1.5M6 14V5a2 2 0 0 1 4 0M14 14V5a2 2 0 0 1 4 0M6 9h8"/>'),'Piscina','Com deck e jardim'],
+    [svg('<path d="M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0M12 19.5h.01M2 9a15 15 0 0 1 20 0"/>'),'Wi-Fi grátis','Nota 10 dos hóspedes'],
+    [svg('<rect x="3" y="7" width="18" height="10" rx="3"/><path d="M7 17v2M17 17v2M3 12h18"/>'),'Estacionamento','Grátis no local'],
+    [svg('<circle cx="11" cy="4" r="2"/><circle cx="18" cy="8" r="2"/><circle cx="4" cy="8" r="2"/><path d="M8 14c0-2 1.5-4 4-4s4 2 4 4c0 3-2 5-4 5s-4-2-4-5z"/>'),'Pet friendly','Sem custo extra'],
+  ];
+  document.getElementById('feats').innerHTML = feats.map(([i,b,s]) => `<div class="feat"><span class="ico">${i}</span><b>${b}</b><span>${s}</span></div>`).join('');
+
+  const rooms = [
+    ['Suíte Standard','suite-standard',2,'Cama de casal',374,['Ar-condicionado','Wi-Fi','TV']],
+    ['Suíte com Varanda','varanda-corredor',2,'Cama de casal',403,['Varanda','Rede','Wi-Fi']],
+    ['Suíte Deluxe Queen','suite-queen',3,'Queen + sofá-cama',430,['Smart TV','Frigobar','Ar']],
+    ['Suíte King-size','suite-king',2,'Cama king-size',460,['Ar-condicionado','Wi-Fi','Frigobar']],
+    ['Suíte Família','suite-familia',4,'Casal + solteiros',490,['Espaço amplo','TV','Ar']],
+    ['Suíte com Hidromassagem','banheiro-hidro',2,'Cama de casal',540,['Hidromassagem','Ar','Wi-Fi']],
+  ];
+  document.getElementById('grid').innerHTML = rooms.map(([n,img,cap,bed,p,ch]) => `<article class="room">
+    <div class="ph"><img src="fotos/${img}.jpg" alt="${n}" loading="lazy"><span class="off">Café incluso</span></div>
+    <div class="bd"><div class="top"><h3>${n}</h3><span class="stars">★ 9,4</span></div>
+      <p class="meta">Até ${cap} pessoas · ${bed}</p>
+      <div class="chips">${ch.map(c => `<span>${c}</span>`).join('')}</div>
+      <div class="pr"><div><b>R$ ${p}</b> <small>/ noite</small></div><a class="btn" href="#busca" style="min-height:42px;padding:0 18px">Reservar</a></div></div></article>`).join('');
+
+  const cats = [['Funcionários',9.9],['Localização',9.6],['Conforto',9.4],['Comodidades',9.3],['Limpeza',9.3],['Custo-benefício',9.0]];
+  document.getElementById('cats').innerHTML = cats.map(([n,v]) => `<div class="cat"><span>${n}</span><span>${String(v).replace('.',',')}</span><i style="--w:${v*10}%"></i></div>`).join('');
+
+  const t0 = new Date(); const iso = d => `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+  document.getElementById('d1').min = iso(t0); document.getElementById('d2').min = iso(new Date(+t0 + 864e5));
+  const toast = document.getElementById('toast'); let tt;
+  document.getElementById('busca').addEventListener('submit', e => {
+    e.preventDefault();
+    toast.textContent = 'No site final, aqui abre o calendário com as suítes livres e o hóspede reserva sozinho (veja funcionando no Esboço 1).';
+    toast.classList.add('on'); clearTimeout(tt); tt = setTimeout(() => toast.classList.remove('on'), 5000);
+  });
+}
+</script>
+<style>
+.orc-ball{position:fixed;left:18px;bottom:18px;z-index:9999;width:60px;height:60px;border-radius:50%;background:#1f3dff;color:#fff;display:grid;place-items:center;box-shadow:0 10px 28px rgba(15,25,90,.35);text-decoration:none;transition:transform .2s}
+.orc-ball:hover{transform:scale(1.07)}
+.orc-ball:focus-visible{outline:3px solid #ffd23f;outline-offset:3px}
+.orc-ball span{position:absolute;left:70px;white-space:nowrap;background:#11152a;color:#fff;font:600 13px Inter,system-ui,sans-serif;padding:7px 12px;border-radius:999px;opacity:0;transform:translateX(-6px);transition:opacity .2s,transform .2s;pointer-events:none}
+.orc-ball:hover span,.orc-ball:focus-visible span{opacity:1;transform:none}
+@media(max-width:700px){.orc-ball{bottom:84px;width:54px;height:54px}}
+@media(prefers-reduced-motion:reduce){.orc-ball,.orc-ball span{transition:none}}
+</style>
+<a class="orc-ball" href="index.html#investimento" aria-label="Voltar ao orçamento"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg><span>Voltar ao orçamento</span></a></body>
+</html>
