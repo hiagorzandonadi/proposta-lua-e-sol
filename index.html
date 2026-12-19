@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proposta · Site da Pousada Lua &amp; Sol</title>
+<meta name="description" content="Proposta do Ninho Studio para o site da Pousada Lua & Sol: modelos de visual, o que vem no site e investimento.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Inter:wght@400;500;600&family=Fraunces:opsz,wght@9..144,500&family=Kaushan+Script&family=Poppins:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--band:#1f3dff;--band2:#1530d6;--acc:#ffd23f;--ink:#11152a;--soft:#5b6178;--line:#e2e5ef;--bg:#fff;--tint:#f3f5ff;color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.6 Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);overflow-x:clip}
+img{display:block;max-width:100%}
+h1,h2,h3,.brand b{font-family:Sora,system-ui,sans-serif;letter-spacing:-.01em}
+.wrap{max-width:1160px;margin:0 auto;padding-inline:max(5vw,16px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 26px;border-radius:999px;border:0;font:600 16px Inter,sans-serif;text-decoration:none;cursor:pointer;background:var(--band);color:#fff}
+.btn.y{background:var(--acc);color:var(--ink)}
+.btn.wa{background:#1fae5b}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+/* hero */
+header{background:var(--band);color:#fff;position:relative;overflow:hidden;padding:24px 0 140px}
+header::after{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;background:var(--band2)}
+header::before{content:"";position:absolute;right:14%;bottom:-70px;width:180px;height:180px;border-radius:50%;background:var(--acc)}
+.top{position:relative;z-index:1}
+.brand{display:flex;align-items:center;gap:10px;margin-bottom:56px}
+.brand b{font-size:19px}.brand span{opacity:.75;font-size:14px}
+.eyebrow{display:inline-block;background:rgba(255,255,255,.14);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:600;margin-bottom:16px}
+h1{font-size:clamp(34px,6vw,58px);line-height:1.04;margin:0 0 16px;max-width:15ch}
+.top p{font-size:18px;max-width:54ch;opacity:.9;margin:0}
+/* sections */
+section{padding:84px 0}
+h2{font-size:clamp(28px,4vw,40px);line-height:1.1;margin:0 0 10px}
+.sub{color:var(--soft);font-size:17px;margin:0 0 34px;max-width:60ch}
+/* models */
+.models{padding-top:84px}
+.model{box-shadow:0 14px 40px rgba(15,25,90,.10)}
+.lift{margin-top:-96px;padding-top:0;position:relative;z-index:2}
+.card0{background:#fff;border-radius:28px;box-shadow:0 24px 60px rgba(15,25,90,.12);padding:clamp(22px,4vw,40px)}
+.mgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+@media(max-width:900px){.mgrid{grid-template-columns:minmax(0,1fr)}}
+.model{background:#fff;border:1px solid var(--line);border-radius:24px;overflow:hidden;box-shadow:0 24px 60px rgba(15,25,90,.12);display:flex;flex-direction:column;text-decoration:none;color:inherit;transition:transform .2s,box-shadow .2s}
+.model:hover{transform:translateY(-4px);box-shadow:0 30px 70px rgba(15,25,90,.18)}
+.mock{position:relative;aspect-ratio:16/11;overflow:hidden;background:#000}
+.mock .bar{position:absolute;inset:0 0 auto;height:24px;background:rgba(255,255,255,.92);display:flex;align-items:center;gap:5px;padding:0 10px;z-index:3}
+.mock .bar i{width:8px;height:8px;border-radius:50%;background:#d0d4de}
+.mock img{width:100%;height:100%;object-fit:cover}
+.mock .ov{position:absolute;inset:24px 0 0;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;color:#fff;padding:16px;z-index:2}
+.m1 .ov{background:linear-gradient(0deg,rgba(9,26,19,.75),rgba(9,26,19,.2));align-items:flex-start;text-align:left;justify-content:flex-end}
+.m1 .ov b{font:500 28px/1.05 Fraunces,serif}
+.m2 .ov{background:rgba(6,40,46,.4)}
+.m2 .ov b{font:400 40px "Kaushan Script",cursive}
+.m3{background:#fff}
+.m3 .ov{inset:34px 12px 26px;border-radius:14px;overflow:hidden;background:linear-gradient(90deg,rgba(10,20,45,.7),rgba(10,20,45,.1));align-items:flex-start;text-align:left;justify-content:flex-end}
+.m3 img{position:absolute;inset:34px 12px 26px;width:calc(100% - 24px);height:calc(100% - 60px);border-radius:14px}
+.m3 .ov b{font:700 22px/1.1 Poppins,sans-serif}
+.mock small{display:block;font-size:12px;opacity:.85;margin-top:4px}
+.mbd{padding:20px 22px 24px;display:flex;flex-direction:column;gap:8px;flex:1}
+.mbd h3{margin:0;font-size:20px}
+.mbd p{margin:0;color:var(--soft);font-size:15px}
+.mbd .go{margin-top:auto;padding-top:12px;font-weight:600;color:var(--band)}
+.tagk{display:inline-block;align-self:flex-start;background:var(--tint);color:var(--band);font-size:13px;font-weight:600;border-radius:999px;padding:4px 12px}
+.hint{color:var(--soft);font-size:14px;margin-top:18px}
+.sketch{margin-top:24px;background:#fff8d6;border:1px solid #f3dd7a;border-radius:18px;padding:18px 22px;font-size:15px;line-height:1.6}
+.sketch b{display:block;font-size:17px;margin-bottom:4px}
+/* scope */
+.scope{background:var(--tint)}
+.sgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+@media(max-width:860px){.sgrid{grid-template-columns:minmax(0,1fr)}}
+.box{background:#fff;border-radius:22px;padding:28px;border:1px solid var(--line)}
+.box h3{margin:0 0 14px;font-size:19px}
+.ans{list-style:none;margin:0;padding:0;display:grid}
+.ans li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;padding:11px 0;border-bottom:1px solid var(--line);font-size:15px}
+.ans li:last-child{border:0}
+.ans span{color:var(--soft)}.ans b{text-align:right;font-weight:600}
+.inc{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.inc li{display:grid;grid-template-columns:26px 1fr;gap:10px;font-size:15px}
+.inc i{width:26px;height:26px;border-radius:50%;background:var(--band);color:#fff;display:grid;place-items:center;font-style:normal;font-size:14px;font-weight:700}
+/* price */
+.pgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;align-items:stretch}
+@media(max-width:760px){.pgrid{grid-template-columns:minmax(0,1fr)}}
+.price{border:1px solid var(--line);border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:10px}
+.price.main{background:var(--band);color:#fff;border-color:var(--band)}
+.price .lbl{font-weight:600;font-size:15px;opacity:.85}
+.price .val{font:700 clamp(38px,5vw,50px)/1 Sora,sans-serif}
+.price .val small{font-size:18px;font-weight:600}
+.price p{margin:0;font-size:15px}
+.price.main p{opacity:.9}
+.price ul{margin:6px 0 0;padding-left:18px;font-size:15px;display:grid;gap:6px}
+.price .rec{align-self:flex-start;background:var(--acc);color:var(--ink);font-size:13px;font-weight:700;border-radius:999px;padding:4px 12px}
+.price.alt{background:#fff}
+.price.alt .sm{color:var(--soft)}
+.tag-must{align-self:flex-start;background:#11152a;color:#fff;font-size:13px;font-weight:700;border-radius:999px;padding:4px 12px}
+.price.must{border:2px solid #11152a}
+.price.opt{border:2px solid var(--acc);background:#fffdf3}
+.price .why{font-weight:600;color:var(--ink)}
+.receipt{margin:26px auto 0;max-width:640px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px 26px;box-shadow:0 10px 30px rgba(15,25,90,.08);font-size:15px}
+.receipt h3{margin:0 0 8px;font-size:18px}
+.receipt>div{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:11px 0;border-bottom:1px dashed #cfd4e4}
+.receipt b{white-space:nowrap}
+.receipt small{color:var(--soft);font-size:13px}
+.receipt .rt{border-bottom:2px solid var(--ink);font-size:17px}
+.receipt .rt b{font:700 19px Sora,sans-serif;color:var(--band)}
+.receipt .ro{border:0;color:var(--soft);padding-bottom:0}
+.receipt .ro small{display:block}
+@media(max-width:520px){.receipt>div{flex-direction:column;gap:2px}}
+.price .note{color:var(--soft);font-size:14px;margin-top:auto;padding-top:8px}
+.extras{margin-top:26px;border:1px dashed #c9cfe2;border-radius:20px;padding:22px 24px}
+.extras h3{margin:0 0 10px;font-size:17px}
+.extras b{white-space:nowrap}
+.extras div{display:flex;justify-content:space-between;gap:16px;padding:8px 0;font-size:15px;border-bottom:1px solid var(--line)}
+.extras div:last-of-type{border:0}
+.extras p{margin:10px 0 0;color:var(--soft);font-size:14px}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;counter-reset:s}
+@media(max-width:860px){.steps{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:520px){.steps{grid-template-columns:minmax(0,1fr)}}
+.step{background:var(--tint);border-radius:20px;padding:22px}
+.step b{display:block;font-size:17px;margin-bottom:4px}
+.step span{color:var(--soft);font-size:15px}
+.step .n{width:36px;height:36px;border-radius:50%;background:var(--acc);display:grid;place-items:center;font-weight:700;margin-bottom:14px}
+.cta{background:var(--ink);color:#fff;border-radius:28px;padding:clamp(28px,5vw,52px);display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.cta h2{margin:0 0 6px}.cta p{margin:0;opacity:.8}
+footer{text-align:center;color:var(--soft);font-size:14px;padding:30px 16px 40px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.model{transition:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap top">
+  <div class="brand">
+    <svg width="38" height="38" viewBox="0 0 38 38" aria-hidden="true"><circle cx="19" cy="19" r="19" fill="#fff"/><path d="M9 22c2.5 5 7 7 10 7s7.5-2 10-7" stroke="#1f3dff" stroke-width="3.2" fill="none" stroke-linecap="round"/><circle cx="19" cy="15" r="5" fill="#ffd23f"/></svg>
+    <div><b>Ninho Studio</b><br><span>Criação de sites</span></div>
+  </div>
+  <span class="eyebrow">Proposta para a Pousada Lua &amp; Sol</span>
+  <h1>Um site com reservas próprio, do jeito da pousada</h1>
+  <p>Logo abaixo está o orçamento, com tudo o que vem no site. Mais embaixo, três esboços rápidos de visual com as fotos reais da pousada. O site final pode ter qualquer formato: a gente desenvolve do seu jeito.</p>
+</div></header>
+
+<main>
+<section id="investimento" class="lift"><div class="wrap"><div class="card0">
+  <h2>Investimento</h2>
+  <p class="sub">Você paga a criação do site uma vez só. Depois, tem uma taxa mensal obrigatória para manter o site no ar.</p>
+  <div class="pgrid">
+    <div class="price main">
+      <span class="lbl">1 · Criação do site com reservas</span>
+      <span class="val">R$ 2.500</span>
+      <p><b>Pago uma vez só.</b> Em duas partes: 50% para começar e 50% na entrega. Ou em até 12x no cartão.</p>
+      <ul><li>Tudo o que está na lista de inclusos</li><li>Duas rodadas de ajustes no visual</li><li>Treinamento rápido para usar o painel</li></ul>
+    </div>
+    <div class="price alt must">
+      <span class="tag-must">Obrigatório</span>
+      <span class="lbl sm">2 · Taxa de manutenção mensal</span>
+      <span class="val">R$ 50<small>/mês</small></span>
+      <p class="why">É o que mantém o site no ar todo mês. Sem ele, o site sai do ar.</p>
+      <ul><li>Site, painel e reservas funcionando</li><li>Domínio (endereço do site) e hospedagem pagos</li><li>Backup e segurança</li></ul>
+      <p class="note">Alterações não estão incluídas: cada uma é orçada à parte.</p>
+    </div>
+
+  </div>
+  <div class="receipt" aria-label="Resumo dos valores">
+    <h3>Resumo</h3>
+    <div class="rl"><span>Criação do site com reservas <small>(uma vez só)</small></span><b>R$ 2.500</b></div>
+    <div class="rl"><span>+ Taxa de manutenção obrigatória <small>(todo mês)</small></span><b>R$ 50/mês</b></div>
+    <div class="rt"><span>Para começar</span><b>R$ 2.500 + R$ 50/mês</b></div>
+  </div>
+  <div class="extras">
+    <h3>Opcionais, se quiser no futuro</h3>
+    <div><span>Pagamento pelo site (Pix e cartão), com confirmação automática</span><b>+ R$ 1.200</b></div>
+    <div><span>Agenda ligada ao Booking e Airbnb, para a data fechar sozinha nos dois</span><b>+ R$ 1.500</b></div>
+    <p>Sem a ligação com o Booking, as reservas que chegarem por lá você bloqueia no painel, em poucos segundos, para não vender a mesma data duas vezes.</p>
+  </div>
+</div></div></section>
+
+<section class="scope"><div class="wrap">
+  <h2>O que você pediu e o que vem no site</h2>
+  <p class="sub">Montei a proposta a partir das suas respostas no questionário.</p>
+  <div class="sgrid">
+    <div class="box"><h3>Suas respostas</h3>
+      <ul class="ans">
+        <li><span>Reservas</span><b>O hóspede reserva sozinho pelo site</b></li>
+        <li><span>Pagamento</span><b>Combinado direto com a pousada</b></li>
+        <li><span>Booking e outros sites</span><b>Não precisa ligar</b></li>
+        <li><span>Painel de controle</span><b>Sim</b></li>
+        <li><span>Suítes</span><b>Mais de 10</b></li>
+        <li><span>Café da manhã</span><b>Incluso</b></li>
+        <li><span>Fotos das suítes</span><b>Já tem de todas</b></li>
+        <li><span>Visual</span><b>Ver opções e escolher</b></li>
+        <li><span>Domínio</span><b>Ainda não tem</b></li>
+        <li><span>Prazo</span><b>Sem pressa</b></li>
+      </ul>
+    </div>
+    <div class="box"><h3>O que está incluso</h3>
+      <ul class="inc">
+        <li><i>✓</i>Site completo da pousada, com visual desenvolvido sob medida (em qualquer formato), pronto para celular</li>
+        <li><i>✓</i>Calendário de reservas: o hóspede escolhe as datas e vê só as suítes livres</li>
+        <li><i>✓</i>Painel para você ver as reservas, bloquear datas e mudar os preços pelo celular</li>
+        <li><i>✓</i>Aviso a cada nova reserva, com os dados do hóspede para combinar o pagamento</li>
+        <li><i>✓</i>Todas as suítes cadastradas, com fotos, capacidade e preço</li>
+        <li><i>✓</i>Botão do WhatsApp, avaliações, mapa e regras da pousada</li>
+        <li><i>✓</i>Registro do domínio (ex.: pousadaluaesol.com.br) no nome da pousada</li>
+        <li><i>✓</i>Ajuda para montar a regra de cancelamento que vai aparecer no site</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section class="models" id="esbocos"><div class="wrap">
+  <h2>Esboços de visual</h2>
+  <p class="sub">Três esboços rápidos com as fotos reais da pousada. Abra cada um: dentro dele, a bolinha azul traz você de volta ao orçamento.</p>
+  <div class="mgrid">
+    <a class="model" href="modelo-1.html">
+      <div class="mock m1"><div class="bar"><i></i><i></i><i></i></div><img src="fotos/jardim-escada.jpg" alt=""><div class="ov"><b>Lua &amp; Sol</b><small>Natureza e aconchego</small></div></div>
+      <div class="mbd"><span class="tagk">Esboço com reserva funcionando</span><h3>Esboço 1 · Natural</h3><p>Verde e elegante, com o calendário de reservas completo: o hóspede escolhe as datas, vê as suítes livres e reserva.</p><span class="go">Abrir esboço →</span></div>
+    </a>
+    <a class="model" href="modelo-2.html">
+      <div class="mock m2"><div class="bar"><i></i><i></i><i></i></div><img src="fotos/piscina.jpg" alt=""><div class="ov"><b>Lua &amp; Sol</b><small>Clima de férias</small></div></div>
+      <div class="mbd"><span class="tagk">Esboço de visual</span><h3>Esboço 2 · Tropical</h3><p>Alegre e colorido, com fotos em colagem, títulos manuscritos e as suítes num carrossel.</p><span class="go">Abrir esboço →</span></div>
+    </a>
+    <a class="model" href="modelo-3.html">
+      <div class="mock m3"><div class="bar"><i></i><i></i><i></i></div><img src="fotos/jardim-escada.jpg" alt=""><div class="ov"><b>Seu descanso em Castelo</b><small>Reserve em poucos toques</small></div></div>
+      <div class="mbd"><span class="tagk">Esboço de visual</span><h3>Esboço 3 · Clean</h3><p>Moderno e direto, no estilo dos grandes sites de reserva, com a busca de datas em destaque.</p><span class="go">Abrir esboço →</span></div>
+    </a>
+  </div>
+  <div class="sketch"><b>São só esboços rápidos.</b> Servem para mostrar a qualidade e alguns caminhos possíveis, não são o site final. Podemos desenvolver em qualquer formato: misturar os modelos, seguir um site que você goste ou criar algo totalmente novo, com as cores e o jeito da pousada. Qualquer visual recebe o sistema de reservas. Preços e datas ocupadas nos esboços são de exemplo.</div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <h2>Como vai ser</h2>
+  <p class="sub">Sem pressa, mas sem enrolação: o site fica pronto em até 1 mês depois da aprovação.</p>
+  <div class="steps">
+    <div class="step"><div class="n">1</div><b>Definimos o visual</b><span>A partir de um esboço, de uma referência sua ou do zero.</span></div>
+    <div class="step"><div class="n">2</div><b>Me manda o material</b><span>Fotos de cada suíte, preços e as regras da pousada.</span></div>
+    <div class="step"><div class="n">3</div><b>Eu monto e te mostro</b><span>Você vê o site pronto e pede os ajustes.</span></div>
+    <div class="step"><div class="n">4</div><b>Site no ar</b><span>Com o seu domínio e você usando o painel.</span></div>
+  </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <div class="cta"><div><h2>Vamos fazer o site da Lua &amp; Sol?</h2><p>Me conta o que achou dos esboços e como imagina o seu.</p></div><a class="btn wa" id="wa" href="#" target="_blank" rel="noopener">Responder pelo WhatsApp</a></div>
+</div></section>
+</main>
+<footer>Ninho Studio · Proposta válida por 15 dias</footer>
+
+<script>
+{
+  const msg = 'Olá! Vi a proposta do site da Pousada Lua & Sol. ';
+  document.getElementById('wa').href = 'https://wa.me/5527997071235?text=' + encodeURIComponent(msg);
+}
+</script>
+</body>
+</html>
